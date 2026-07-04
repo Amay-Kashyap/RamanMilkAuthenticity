@@ -1,0 +1,2 @@
+full_geometric_median_weight,loo_mean_weight,loo_sd_weight,loo_min_weight,loo_max_weight,loo_range,max_abs_change_from_full,pct_abs_change_from_full_max,times_geometric_highest,n_leave_one_out_runs,proportion_geometric_highest
+0.35697340100679253,0.3569653926579647,0.0037371549708655463,0.34900184561024017,0.36330183398065663,0.014299988370416461,0.007971555396552366,2.2330950636853424,43,45,0.9555555555555556

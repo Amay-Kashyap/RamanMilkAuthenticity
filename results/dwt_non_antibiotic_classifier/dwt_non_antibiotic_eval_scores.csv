@@ -1,0 +1,13 @@
+sample,true_label,DWT_D5D6_L2,pred_non_antibiotic
+0pt05% starch Amul,non_antibiotic,0.0979533537602395,control
+0pt75 g_L Urea Amul,non_antibiotic,0.30785553893728396,non_antibiotic
+1% starch Amul,non_antibiotic,0.1440493962819272,control
+10% dilution Amul,non_antibiotic,0.16687035294895608,control
+3 g_L Urea Amul,non_antibiotic,0.13441908044486733,control
+40% Vegetable oil Amul,non_antibiotic,0.2658031521599378,non_antibiotic
+5% Vegetable oil Amul,non_antibiotic,0.24306657782004265,non_antibiotic
+50% dilution Amul,non_antibiotic,0.14721083533712684,control
+Akshyakalpa full fat 1,control,0.15148997207371945,control
+Akshyakalpa full fat 2,control,0.11808937081660385,control
+Amul full fat 1,control,0.17496343288900823,non_antibiotic
+Amul full fat 2,control,0.17196992000367736,control

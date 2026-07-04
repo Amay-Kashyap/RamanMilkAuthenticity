@@ -1,0 +1,42 @@
+[
+  {
+    "notebook": "raman_intensity_matrix_functional.ipynb",
+    "status": "error",
+    "elapsed_s": 11.65,
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'Final/raman_preprocessed_intensity_matrix_integer_wavenumbers_400_3500.xlsx'",
+    "cell_index": 2,
+    "executed_copy": "executed_notebooks\\raman_intensity_matrix_functional.ipynb"
+  },
+  {
+    "notebook": "raman_evaluation_dataset.ipynb",
+    "status": "error",
+    "elapsed_s": 7.3,
+    "error": "KeyError: \"None of [Index(['Label', 'Brand', 'Treatment', 'Concentration', 'Laser', 'Power',\\n       'Exposure'],\\n      dtype='object')] are in the [columns]\"",
+    "cell_index": 2,
+    "executed_copy": "executed_notebooks\\raman_evaluation_dataset.ipynb"
+  },
+  {
+    "notebook": "raman_final_dataset_alignment.ipynb",
+    "status": "error",
+    "elapsed_s": 5.66,
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'evaluation_spectra_combined.xlsx'",
+    "cell_index": 2,
+    "executed_copy": "executed_notebooks\\raman_final_dataset_alignment.ipynb"
+  },
+  {
+    "notebook": "raman_loo_authenticity.ipynb",
+    "status": "ok",
+    "elapsed_s": 66.52,
+    "error": null,
+    "cell_index": null,
+    "executed_copy": "executed_notebooks\\raman_loo_authenticity.ipynb"
+  },
+  {
+    "notebook": "adulterated_spectra_classification.ipynb",
+    "status": "ok",
+    "elapsed_s": 121.8,
+    "error": null,
+    "cell_index": null,
+    "executed_copy": "executed_notebooks\\adulterated_spectra_classification.ipynb"
+  }
+]

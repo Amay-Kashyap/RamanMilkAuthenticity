@@ -1,0 +1,2 @@
+n_controls_dev,n_non_antibiotic_dev,n_antibiotic_excluded,n_unknown_excluded,control_mean_DWT_L2,non_antibiotic_mean_DWT_L2,mean_difference,welch_p,mannwhitney_p,dev_auc,youden_threshold,dev_TN,dev_FP,dev_FN,dev_TP,dev_Accuracy,dev_Sensitivity,dev_Specificity,eval_auc,eval_TN,eval_FP,eval_FN,eval_TP,eval_Accuracy,eval_Sensitivity,eval_Specificity
+45,20,12,6,0.14701816735613013,0.2462605354919169,0.09924236813578677,1.1182256280928951e-07,4.3499816335242995e-07,0.8955555555555555,0.17248389663497388,36,9,3,17,0.8153846153846154,0.85,0.8,0.53125,3,1,5,3,0.5,0.375,0.75

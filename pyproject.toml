@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raman-milk-authenticity"
+version = "0.1.0"
+description = "Clean Raman spectroscopy workflows for milk consensus spectra, authenticity scoring, and adulteration screening."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Raman Spectroscopy Project Contributors"}
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "openpyxl>=3.1",
+  "pandas>=2.1",
+  "PyWavelets>=1.5",
+  "scikit-learn>=1.3",
+  "scipy>=1.11"
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4", "nbconvert>=7"]
+consensus = ["POT>=0.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

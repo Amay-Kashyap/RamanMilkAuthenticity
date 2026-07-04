@@ -1,0 +1,4 @@
+comparison,weight_difference,weight_ratio,sensitivity_ratio
+Geometric Median vs Arithmetic Mean,0.058508000000000004,1.196029685222723,1.1960388035569927
+Geometric Median vs DWT D5:D6,0.012411000000000005,1.0360196423285215,1.03594351732991
+Geometric Median vs equal weighting,0.02363966666666667,1.070919,

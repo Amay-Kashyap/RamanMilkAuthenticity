@@ -1,0 +1,2 @@
+n_permutations,n_authentic,n_adulterated,observed_auc,permutation_auc_mean,permutation_auc_sd,auc_permutation_p_one_sided,observed_mean_score_difference_adulterated_minus_authentic,permutation_diff_mean,permutation_diff_sd,diff_permutation_p_one_sided
+10000,45,38,0.883625730994152,0.5001161111111111,0.06373821966795366,9.999000099990002e-05,1.531173874018176,7.695104106168449e-05,0.26746541756640835,9.999000099990002e-05

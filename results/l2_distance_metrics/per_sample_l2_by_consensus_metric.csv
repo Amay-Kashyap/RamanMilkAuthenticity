@@ -1,0 +1,416 @@
+sample,class,metric,L2_distance
+Amul full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.30386760393481105
+Amul full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.37434458685416494
+Amul full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.27833026631980246
+Amul full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.38678080239120805
+Amul full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3290411122373346
+Amul toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.33176558504516723
+Amul toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.287099269521658
+Amul toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.44667678591293003
+Amul toned milk after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.6333966299245473
+Amul toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.34720450294359184
+Heritage full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Arithmetic Mean,0.24615532036128954
+Heritage full cream RT 532nm 100% 600g 50xL 10s 10times 400-3500cm-1.txt,control,Arithmetic Mean,0.4749356731399582
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole after heating.txt,control,Arithmetic Mean,0.3144401212657736
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Arithmetic Mean,0.24092528204738406
+Heritage full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.2447745990303315
+Heritage full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.24944299234573877
+Heritage special 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Arithmetic Mean,0.3188249460466711
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.26661697957893055
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole_Re.txt,control,Arithmetic Mean,0.3023202626497653
+Heritage special RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3561984117090424
+Heritage special acidic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.5033899607668828
+Heritage special basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.2935245429339203
+Heritage toned Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.20629760687322785
+Heritage toned RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.28284376466167527
+Heritage toned RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.2468679290479539
+Heritage toned after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.37514590183837165
+Heritage toned basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.35276894515573615
+Nandani full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3197438047796083
+Nandani full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.30021848162220643
+Nandani full cream RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3093674679103011
+Nandani full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3540231658877538
+Nandani full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3625278445120099
+Nandani toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.3039782754925531
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Arithmetic Mean,0.3377160250893138
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.34958962571901403
+Nandani toned milk RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.256455589210111
+Nandani toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.21185463497198986
+Nandani toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.32616733479624843
+Nestle toned milk Cold 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.5302785956202106
+Nestle toned milk RT 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.5156614429108446
+Nestle toned milk after heating 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.6957303180676639
+Nestle toned milk basic 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Arithmetic Mean,0.6051937977839448
+Akshay Kalpa milk,control,Arithmetic Mean,0.7702829825346867
+Nandani Skim milk,control,Arithmetic Mean,0.75277537072419
+Amul full cream Cold,control,Arithmetic Mean,0.30200091745270424
+Doxy 0.5x,adulterated,Arithmetic Mean,0.5924593256649889
+Doxy 1x,adulterated,Arithmetic Mean,0.5627521607662873
+Doxy 2x,adulterated,Arithmetic Mean,0.5210020648044675
+Doxy 3x,adulterated,Arithmetic Mean,0.551474483028347
+Enro 0.5x,adulterated,Arithmetic Mean,0.778085284441822
+Enro 1x,adulterated,Arithmetic Mean,0.48721432478112875
+Enro 2x,adulterated,Arithmetic Mean,0.48060389993814545
+Enro 3x,adulterated,Arithmetic Mean,0.5633948285055046
+Doxy-R 0.5x,adulterated,Arithmetic Mean,0.6581889735331148
+Doxy-R 1x,adulterated,Arithmetic Mean,0.6581889735331148
+Doxy-R 2x,adulterated,Arithmetic Mean,1.2040682521014587
+Doxy-R 3x,adulterated,Arithmetic Mean,0.4992557103785228
+Urea 0.5x,adulterated,Arithmetic Mean,0.4745198074069688
+Urea 1x,adulterated,Arithmetic Mean,0.41150349149903287
+Urea 2x,adulterated,Arithmetic Mean,0.7972897449512277
+Water 0.5x,adulterated,Arithmetic Mean,0.5833421529065477
+Water 1x,adulterated,Arithmetic Mean,0.5064808870831687
+Water 2x,adulterated,Arithmetic Mean,0.47397767681114567
+Water 3x,adulterated,Arithmetic Mean,0.48521021865205033
+0.05% Starch,adulterated,Arithmetic Mean,0.7238527890321549
+0.2% Starch,adulterated,Arithmetic Mean,0.7711988380900054
+0.75 g/L Urea,adulterated,Arithmetic Mean,0.7539058707826336
+1% Starch,adulterated,Arithmetic Mean,0.7307871464337
+10% dilution re,adulterated,Arithmetic Mean,0.7490727345136007
+1.5 g/L Urea,adulterated,Arithmetic Mean,0.7539058707826336
+20% Veg oil re,adulterated,Arithmetic Mean,0.7519874665742988
+3 g/L Urea,adulterated,Arithmetic Mean,0.7454220799915763
+30% dilution re,adulterated,Arithmetic Mean,0.7610066601967534
+40% Veg oil re,adulterated,Arithmetic Mean,0.7470115448220422
+5% Veg oil,adulterated,Arithmetic Mean,0.6480406851897623
+5% Veg oil re,adulterated,Arithmetic Mean,0.7519874665742988
+50% dilution re,adulterated,Arithmetic Mean,0.7533246883997377
+Sample 1 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Arithmetic Mean,0.4982155386501617
+Sample 2 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Arithmetic Mean,0.7146598008302446
+Sample 3 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Arithmetic Mean,0.6301659198300041
+Sample 4 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Arithmetic Mean,0.4457949748085075
+Sample 5 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Arithmetic Mean,0.6313491893452695
+Sample 6 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Arithmetic Mean,0.5115045698705846
+Amul full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.30386760393481105
+Amul full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3743445868541649
+Amul full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.27833026631980246
+Amul full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.38678080239120805
+Amul full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3290411122373347
+Amul toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3317655850451672
+Amul toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.287099269521658
+Amul toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.44667678591293003
+Amul toned milk after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.6333966299245473
+Amul toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3472045029435918
+Heritage full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,B-spline Mean,0.24615532036128954
+Heritage full cream RT 532nm 100% 600g 50xL 10s 10times 400-3500cm-1.txt,control,B-spline Mean,0.4749356731399582
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole after heating.txt,control,B-spline Mean,0.31444012126577364
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,B-spline Mean,0.24092528204738406
+Heritage full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.2447745990303315
+Heritage full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.24944299234573875
+Heritage special 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,B-spline Mean,0.31882494604667105
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.26661697957893055
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole_Re.txt,control,B-spline Mean,0.3023202626497653
+Heritage special RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3561984117090424
+Heritage special acidic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.5033899607668828
+Heritage special basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.2935245429339203
+Heritage toned Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.20629760687322785
+Heritage toned RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.28284376466167527
+Heritage toned RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.24686792904795388
+Heritage toned after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3751459018383717
+Heritage toned basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3527689451557362
+Nandani full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3197438047796083
+Nandani full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3002184816222065
+Nandani full cream RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3093674679103011
+Nandani full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3540231658877538
+Nandani full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3625278445120099
+Nandani toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3039782754925531
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,B-spline Mean,0.3377160250893138
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.34958962571901403
+Nandani toned milk RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.256455589210111
+Nandani toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.21185463497198986
+Nandani toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.3261673347962484
+Nestle toned milk Cold 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.5302785956202106
+Nestle toned milk RT 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.5156614429108446
+Nestle toned milk after heating 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.6957303180676638
+Nestle toned milk basic 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,B-spline Mean,0.6051937977839448
+Akshay Kalpa milk,control,B-spline Mean,0.7702829825346865
+Nandani Skim milk,control,B-spline Mean,0.75277537072419
+Amul full cream Cold,control,B-spline Mean,0.30200091745270424
+Doxy 0.5x,adulterated,B-spline Mean,0.5924593256649889
+Doxy 1x,adulterated,B-spline Mean,0.5627521607662873
+Doxy 2x,adulterated,B-spline Mean,0.5210020648044674
+Doxy 3x,adulterated,B-spline Mean,0.5514744830283469
+Enro 0.5x,adulterated,B-spline Mean,0.778085284441822
+Enro 1x,adulterated,B-spline Mean,0.48721432478112875
+Enro 2x,adulterated,B-spline Mean,0.48060389993814545
+Enro 3x,adulterated,B-spline Mean,0.5633948285055046
+Doxy-R 0.5x,adulterated,B-spline Mean,0.6581889735331148
+Doxy-R 1x,adulterated,B-spline Mean,0.6581889735331148
+Doxy-R 2x,adulterated,B-spline Mean,1.2040682521014587
+Doxy-R 3x,adulterated,B-spline Mean,0.4992557103785228
+Urea 0.5x,adulterated,B-spline Mean,0.4745198074069688
+Urea 1x,adulterated,B-spline Mean,0.41150349149903287
+Urea 2x,adulterated,B-spline Mean,0.7972897449512277
+Water 0.5x,adulterated,B-spline Mean,0.5833421529065477
+Water 1x,adulterated,B-spline Mean,0.5064808870831687
+Water 2x,adulterated,B-spline Mean,0.47397767681114567
+Water 3x,adulterated,B-spline Mean,0.48521021865205033
+0.05% Starch,adulterated,B-spline Mean,0.723852789032155
+0.2% Starch,adulterated,B-spline Mean,0.7711988380900054
+0.75 g/L Urea,adulterated,B-spline Mean,0.7539058707826336
+1% Starch,adulterated,B-spline Mean,0.7307871464336999
+10% dilution re,adulterated,B-spline Mean,0.7490727345136006
+1.5 g/L Urea,adulterated,B-spline Mean,0.7539058707826336
+20% Veg oil re,adulterated,B-spline Mean,0.7519874665742988
+3 g/L Urea,adulterated,B-spline Mean,0.7454220799915763
+30% dilution re,adulterated,B-spline Mean,0.7610066601967534
+40% Veg oil re,adulterated,B-spline Mean,0.7470115448220422
+5% Veg oil,adulterated,B-spline Mean,0.6480406851897624
+5% Veg oil re,adulterated,B-spline Mean,0.7519874665742988
+50% dilution re,adulterated,B-spline Mean,0.7533246883997375
+Sample 1 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,B-spline Mean,0.4982155386501617
+Sample 2 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,B-spline Mean,0.7146598008302446
+Sample 3 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,B-spline Mean,0.6301659198300043
+Sample 4 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,B-spline Mean,0.4457949748085075
+Sample 5 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,B-spline Mean,0.6313491893452695
+Sample 6 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,B-spline Mean,0.5115045698705846
+Amul full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.27372743349873996
+Amul full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.3021951824856228
+Amul full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.21902313889072605
+Amul full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.35477659035010367
+Amul full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.31755716595872785
+Amul toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.3975560183804648
+Amul toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.3114901957762271
+Amul toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.5314297330805782
+Amul toned milk after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.7099127445943484
+Amul toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.43307700294049045
+Heritage full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Robust Median Centre,0.2086096619905783
+Heritage full cream RT 532nm 100% 600g 50xL 10s 10times 400-3500cm-1.txt,control,Robust Median Centre,0.4158778626906619
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole after heating.txt,control,Robust Median Centre,0.26618872924620546
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Robust Median Centre,0.18940803536916936
+Heritage full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.23261953341123512
+Heritage full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.19862343614294342
+Heritage special 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Robust Median Centre,0.38572136218082254
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.31425926590798914
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole_Re.txt,control,Robust Median Centre,0.2967843725229123
+Heritage special RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.41324784068290465
+Heritage special acidic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.5310759595107803
+Heritage special basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.3466715880826216
+Heritage toned Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.22816557579947885
+Heritage toned RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.32454825924576186
+Heritage toned RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.302306334393517
+Heritage toned after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.3907640698485821
+Heritage toned basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.36921768134037486
+Nandani full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.25187740730097735
+Nandani full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.2453381043182393
+Nandani full cream RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.2421211828207412
+Nandani full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.32567970467630114
+Nandani full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.31718905423802163
+Nandani toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.2595915319543939
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Robust Median Centre,0.2759763054152487
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.2801888976758732
+Nandani toned milk RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.2036922455917503
+Nandani toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.2528630583361721
+Nandani toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.35438818933679095
+Nestle toned milk Cold 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.616460157929186
+Nestle toned milk RT 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.599547843763578
+Nestle toned milk after heating 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.7703443007893734
+Nestle toned milk basic 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Robust Median Centre,0.688998539785073
+Akshay Kalpa milk,control,Robust Median Centre,0.7146328790131624
+Nandani Skim milk,control,Robust Median Centre,0.6969763229840659
+Amul full cream Cold,control,Robust Median Centre,0.2752117980933902
+Doxy 0.5x,adulterated,Robust Median Centre,0.537724677173679
+Doxy 1x,adulterated,Robust Median Centre,0.5026481425083841
+Doxy 2x,adulterated,Robust Median Centre,0.4674258643019385
+Doxy 3x,adulterated,Robust Median Centre,0.4968955444641695
+Enro 0.5x,adulterated,Robust Median Centre,0.761041887529334
+Enro 1x,adulterated,Robust Median Centre,0.43429711644975777
+Enro 2x,adulterated,Robust Median Centre,0.42778835930613623
+Enro 3x,adulterated,Robust Median Centre,0.5072304620598331
+Doxy-R 0.5x,adulterated,Robust Median Centre,0.6209952568402951
+Doxy-R 1x,adulterated,Robust Median Centre,0.6209952568402951
+Doxy-R 2x,adulterated,Robust Median Centre,1.196494551377455
+Doxy-R 3x,adulterated,Robust Median Centre,0.4706292904895358
+Urea 0.5x,adulterated,Robust Median Centre,0.46529146475648464
+Urea 1x,adulterated,Robust Median Centre,0.3654192041210013
+Urea 2x,adulterated,Robust Median Centre,0.8024840619912688
+Water 0.5x,adulterated,Robust Median Centre,0.532363854424805
+Water 1x,adulterated,Robust Median Centre,0.4688500430273563
+Water 2x,adulterated,Robust Median Centre,0.4268385917739757
+Water 3x,adulterated,Robust Median Centre,0.4348158560791823
+0.05% Starch,adulterated,Robust Median Centre,0.6673966221051769
+0.2% Starch,adulterated,Robust Median Centre,0.7153759609486869
+0.75 g/L Urea,adulterated,Robust Median Centre,0.6971128508737071
+1% Starch,adulterated,Robust Median Centre,0.6750971272763335
+10% dilution re,adulterated,Robust Median Centre,0.6927438403535525
+1.5 g/L Urea,adulterated,Robust Median Centre,0.6971128508737071
+20% Veg oil re,adulterated,Robust Median Centre,0.695771746376395
+3 g/L Urea,adulterated,Robust Median Centre,0.689178378122907
+30% dilution re,adulterated,Robust Median Centre,0.704427408299464
+40% Veg oil re,adulterated,Robust Median Centre,0.6913265903661663
+5% Veg oil,adulterated,Robust Median Centre,0.5916327168686992
+5% Veg oil re,adulterated,Robust Median Centre,0.695771746376395
+50% dilution re,adulterated,Robust Median Centre,0.6976519994151232
+Sample 1 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Robust Median Centre,0.47420062232072246
+Sample 2 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Robust Median Centre,0.6588388620364368
+Sample 3 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Robust Median Centre,0.5860792922030366
+Sample 4 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Robust Median Centre,0.38491506301141265
+Sample 5 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Robust Median Centre,0.6081115269809221
+Sample 6 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Robust Median Centre,0.4650820056929797
+Amul full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.26202474590052166
+Amul full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.32804937066794865
+Amul full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.23436911593375903
+Amul full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.35178412867096526
+Amul full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.29592226370646024
+Amul toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.3798995988630908
+Amul toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.3039990978849844
+Amul toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.5049855391413246
+Amul toned milk after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.6921605421220215
+Amul toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.40429773473658237
+Heritage full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Geometric Median,0.21253342348585627
+Heritage full cream RT 532nm 100% 600g 50xL 10s 10times 400-3500cm-1.txt,control,Geometric Median,0.44837058655816175
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole after heating.txt,control,Geometric Median,0.2871771783519297
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Geometric Median,0.18720459972241515
+Heritage full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.20598278547387686
+Heritage full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.20065129754295508
+Heritage special 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Geometric Median,0.3704464552771226
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.30472331076683395
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole_Re.txt,control,Geometric Median,0.3035891930695256
+Heritage special RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.3827558010559631
+Heritage special acidic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.538875788531995
+Heritage special basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.3336359148313281
+Heritage toned Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.21093794821459588
+Heritage toned RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.30160144245572745
+Heritage toned RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.2760129469456267
+Heritage toned after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.3675143721894094
+Heritage toned basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.347731745576699
+Nandani full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.2633842014011444
+Nandani full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.24464626504517553
+Nandani full cream RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.25198431403265953
+Nandani full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.314544774921288
+Nandani full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.31190347749557185
+Nandani toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.2601405638650317
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Geometric Median,0.2970277574521347
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.3045675635234577
+Nandani toned milk RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.1981932918123342
+Nandani toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.21685444153986594
+Nandani toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Geometric Median,0.324106295399304
+Nestle toned milk Cold 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Geometric Median,0.5874891177012235
+Nestle toned milk RT 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Geometric Median,0.5781362581966957
+Nestle toned milk after heating 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Geometric Median,0.7564149125131563
+Nestle toned milk basic 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Geometric Median,0.6659941484016542
+Akshay Kalpa milk,control,Geometric Median,0.7506110617574107
+Nandani Skim milk,control,Geometric Median,0.732269550178871
+Amul full cream Cold,control,Geometric Median,0.26638635263489063
+Doxy 0.5x,adulterated,Geometric Median,0.5661350448555426
+Doxy 1x,adulterated,Geometric Median,0.5309801992510452
+Doxy 2x,adulterated,Geometric Median,0.49117722690089793
+Doxy 3x,adulterated,Geometric Median,0.5237073185563195
+Enro 0.5x,adulterated,Geometric Median,0.77929824637809
+Enro 1x,adulterated,Geometric Median,0.4550053738978974
+Enro 2x,adulterated,Geometric Median,0.4495496225180456
+Enro 3x,adulterated,Geometric Median,0.5348402571040899
+Doxy-R 0.5x,adulterated,Geometric Median,0.6462203852504387
+Doxy-R 1x,adulterated,Geometric Median,0.6462203852504387
+Doxy-R 2x,adulterated,Geometric Median,1.2176958782367207
+Doxy-R 3x,adulterated,Geometric Median,0.48379632679493123
+Urea 0.5x,adulterated,Geometric Median,0.4610894293554994
+Urea 1x,adulterated,Geometric Median,0.37382902549349684
+Urea 2x,adulterated,Geometric Median,0.8103865348420232
+Water 0.5x,adulterated,Geometric Median,0.5593989694847511
+Water 1x,adulterated,Geometric Median,0.4853574704961446
+Water 2x,adulterated,Geometric Median,0.44437002356562216
+Water 3x,adulterated,Geometric Median,0.4545074184771746
+0.05% Starch,adulterated,Geometric Median,0.7019284559313587
+0.2% Starch,adulterated,Geometric Median,0.751147532833987
+0.75 g/L Urea,adulterated,Geometric Median,0.7323994792322079
+1% Starch,adulterated,Geometric Median,0.7094767365714004
+10% dilution re,adulterated,Geometric Median,0.7278087651944005
+1.5 g/L Urea,adulterated,Geometric Median,0.7323994792322079
+20% Veg oil re,adulterated,Geometric Median,0.7320921231848145
+3 g/L Urea,adulterated,Geometric Median,0.7241292762784015
+30% dilution re,adulterated,Geometric Median,0.7400863149217487
+40% Veg oil re,adulterated,Geometric Median,0.7277399212449539
+5% Veg oil,adulterated,Geometric Median,0.6253905148738717
+5% Veg oil re,adulterated,Geometric Median,0.7320921231848145
+50% dilution re,adulterated,Geometric Median,0.7326824869802584
+Sample 1 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Geometric Median,0.4844562729456003
+Sample 2 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Geometric Median,0.6930114407642672
+Sample 3 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Geometric Median,0.6132242805755618
+Sample 4 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Geometric Median,0.4026919607037913
+Sample 5 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Geometric Median,0.626995361527685
+Sample 6 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Geometric Median,0.48836313004690646
+Amul full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5407327906026428
+Amul full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5127263749932384
+Amul full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.46965957561541183
+Amul full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5768827994912482
+Amul full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5898344903048551
+Amul toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.507456964347321
+Amul toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.44017021117237776
+Amul toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.6368143730373809
+Amul toned milk after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.792818782652418
+Amul toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5626259212066961
+Heritage full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Wasserstein Barycenter,0.47700771918838875
+Heritage full cream RT 532nm 100% 600g 50xL 10s 10times 400-3500cm-1.txt,control,Wasserstein Barycenter,0.5268969337612133
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole after heating.txt,control,Wasserstein Barycenter,0.47087247529464227
+Heritage full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 100hole.txt,control,Wasserstein Barycenter,0.47838511713607434
+Heritage full cream RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5216400892492064
+Heritage full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.48321877551066106
+Heritage special 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Wasserstein Barycenter,0.47045433058567276
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.423070577640814
+Heritage special RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole_Re.txt,control,Wasserstein Barycenter,0.42674534734855074
+Heritage special RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5860101742088881
+Heritage special acidic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5196865102806908
+Heritage special basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.44456303375385325
+Heritage toned Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.47236455238040626
+Heritage toned RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.550584199371346
+Heritage toned RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5158914795259206
+Heritage toned after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.6327538420999927
+Heritage toned basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5786001466281246
+Nandani full cream Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5109228177304097
+Nandani full cream RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5343788402325355
+Nandani full cream RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.49887549136096254
+Nandani full cream after heating 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.599032963464677
+Nandani full cream basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.57998051205267
+Nandani toned milk Cold 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5397307098816537
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole after heating.txt,control,Wasserstein Barycenter,0.5124173415285983
+Nandani toned milk RT 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.4929556456547659
+Nandani toned milk RT after 24 h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5093331365133974
+Nandani toned milk RT after 24h 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.47616961316127004
+Nandani toned milk basic 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.5724009994148302
+Nestle toned milk Cold 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.7249941829752445
+Nestle toned milk RT 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.6690406904926206
+Nestle toned milk after heating 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.8118838276272861
+Nestle toned milk basic 532nm 50% 600g 50xL 7s 20times 400-3500cm-1 200hole.txt,control,Wasserstein Barycenter,0.766007096811601
+Akshay Kalpa milk,control,Wasserstein Barycenter,0.736652058227538
+Nandani Skim milk,control,Wasserstein Barycenter,0.7233808424310034
+Amul full cream Cold,control,Wasserstein Barycenter,0.484353079746599
+Doxy 0.5x,adulterated,Wasserstein Barycenter,0.6076608514240343
+Doxy 1x,adulterated,Wasserstein Barycenter,0.5930489950901053
+Doxy 2x,adulterated,Wasserstein Barycenter,0.5647247851285387
+Doxy 3x,adulterated,Wasserstein Barycenter,0.5705717872001168
+Enro 0.5x,adulterated,Wasserstein Barycenter,0.7977610753312558
+Enro 1x,adulterated,Wasserstein Barycenter,0.5563963976488641
+Enro 2x,adulterated,Wasserstein Barycenter,0.5285729174912226
+Enro 3x,adulterated,Wasserstein Barycenter,0.5882300544211112
+Doxy-R 0.5x,adulterated,Wasserstein Barycenter,0.6507575023107613
+Doxy-R 1x,adulterated,Wasserstein Barycenter,0.6507575023107613
+Doxy-R 2x,adulterated,Wasserstein Barycenter,1.2342250258183494
+Doxy-R 3x,adulterated,Wasserstein Barycenter,0.5488050799607381
+Urea 0.5x,adulterated,Wasserstein Barycenter,0.5958108331029908
+Urea 1x,adulterated,Wasserstein Barycenter,0.5214676934111813
+Urea 2x,adulterated,Wasserstein Barycenter,0.8493247395612942
+Water 0.5x,adulterated,Wasserstein Barycenter,0.5854443496168533
+Water 1x,adulterated,Wasserstein Barycenter,0.5419442377978714
+Water 2x,adulterated,Wasserstein Barycenter,0.5270226407669778
+Water 3x,adulterated,Wasserstein Barycenter,0.5323278756077239
+0.05% Starch,adulterated,Wasserstein Barycenter,0.7017147406838673
+0.2% Starch,adulterated,Wasserstein Barycenter,0.7418994123888476
+0.75 g/L Urea,adulterated,Wasserstein Barycenter,0.7285989134212357
+1% Starch,adulterated,Wasserstein Barycenter,0.7070595503582632
+10% dilution re,adulterated,Wasserstein Barycenter,0.7218918215055229
+1.5 g/L Urea,adulterated,Wasserstein Barycenter,0.7285989134212357
+20% Veg oil re,adulterated,Wasserstein Barycenter,0.7210579891262566
+3 g/L Urea,adulterated,Wasserstein Barycenter,0.7188939907446247
+30% dilution re,adulterated,Wasserstein Barycenter,0.732807649223623
+40% Veg oil re,adulterated,Wasserstein Barycenter,0.7190445857703321
+5% Veg oil,adulterated,Wasserstein Barycenter,0.6437292873481754
+5% Veg oil re,adulterated,Wasserstein Barycenter,0.7210579891262566
+50% dilution re,adulterated,Wasserstein Barycenter,0.724397376673068
+Sample 1 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Wasserstein Barycenter,0.5603303213218657
+Sample 2 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Wasserstein Barycenter,0.689032783917541
+Sample 3 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Wasserstein Barycenter,0.626086607940211
+Sample 4 532nm 50% 600g 50xL 10s 10times 400-3500cm-1 200hole,adulterated,Wasserstein Barycenter,0.5532481576902346
+Sample 5 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Wasserstein Barycenter,0.630450061291053
+Sample 6 532nm 50% 600g 50xL 8s 10times 400-3500cm-1 200hole,adulterated,Wasserstein Barycenter,0.5376569812247028
